@@ -35,23 +35,23 @@
     "@tauri-apps/plugin-clipboard-manager": "^2",
     "@tauri-apps/plugin-dialog": "^2.8.4",
     "@tauri-apps/plugin-opener": "^2",
-    "@tiptap/extension-image": "^3.33.0",
-    "@tiptap/extension-link": "^3.33.0",
-    "@tiptap/extension-placeholder": "^3.33.0",
-    "@tiptap/react": "^3.33.0",
-    "@tiptap/starter-kit": "^3.33.0",
-    "dockview": "^8.9.0",
-    "dockview-react": "^8.9.0",
+    "@tiptap/extension-image": "^3.35.1",
+    "@tiptap/extension-link": "^3.35.1",
+    "@tiptap/extension-placeholder": "^3.35.1",
+    "@tiptap/react": "^3.35.1",
+    "@tiptap/starter-kit": "^3.35.1",
+    "dockview": "^8.10.0",
+    "dockview-react": "^8.10.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2",
-    "@types/react": "^19.1.8",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.6",
-    "@vitejs/plugin-react": "^6.0.2",
+    "@vitejs/plugin-react": "^6.3.0",
     "typescript": "~6.0.3",
-    "vite": "^8.0.16"
+    "vite": "^8.4.0"
   }
 }
